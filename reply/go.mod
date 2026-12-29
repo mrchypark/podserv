@@ -1,6 +1,6 @@
 module podserv
 
-go 1.18
+go 1.22
 
 require (
 	github.com/disgoorg/disgo v0.11.3
@@ -10,7 +10,7 @@ require (
 )
 
 require (
-	github.com/andybalholm/brotli v1.0.4 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/disgoorg/log v1.2.0 // indirect
 	github.com/klauspost/compress v1.15.4 // indirect
 	github.com/sasha-s/go-csync v0.0.0-20210812194225-61421b77c44b // indirect
